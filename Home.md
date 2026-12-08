@@ -68,10 +68,12 @@ Ajantasainen tilanne ja tekijät: repon **Projects**-välilehti → Company Brai
 
 ## Dokumentaatio
 
+## Dokumentaatio
+
 | Tiedosto | Sisältö |
 |---|---|
-| `docs/decisions.md` | Teknologiapäätökset ja perustelut |
-| `docs/deployment.md` | Kontit, asennus ja tietokannan käyttöoikeudet |
-| `docs/api.md` | Kaikki API:n endpointit esimerkkeineen |
-| `client/README.md` | Desktop-sovelluksen asennus ja käynnistys |
-| `CONTRIBUTING.md` | Työskentelyohje lyhyesti |
+| [docs/decisions.md](https://github.com/EliasAhjolahti/CloudComputingProject/blob/main/docs/decisions.md) | Teknologiapäätökset ja perustelut |
+| [docs/deployment.md](https://github.com/EliasAhjolahti/CloudComputingProject/blob/main/docs/deployment.md) | Kontit, asennus ja tietokannan käyttöoikeudet |
+| [docs/api.md](https://github.com/EliasAhjolahti/CloudComputingProject/blob/main/docs/api.md) | Kaikki API:n endpointit esimerkkeineen |
+| [client/README.md](https://github.com/EliasAhjolahti/CloudComputingProject/blob/main/client/README.md) | Desktop-sovelluksen asennus ja käynnistys |
+| [CONTRIBUTING.md](https://github.com/EliasAhjolahti/CloudComputingProject/blob/main/CONTRIBUTING.md) | Työskentelyohje lyhyesti |
