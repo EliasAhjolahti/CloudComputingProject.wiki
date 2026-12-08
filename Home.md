@@ -56,7 +56,7 @@ Perustelut tarkemmin: `docs/decisions.md`
 | #8 | Endpointit: asiakas, kannettava, tiketit | ✅ |
 | #11 | Endpointit: ohjeet ja sopimus-PDF | 🔄 |
 | #5 | Tuontiskripti | ⬜ |
-| #9 | Näkymät: asiakas, kannettava, tiketit | ⬜ |
+| #9 | Näkymät: asiakas, kannettava, tiketit | 🔄 |
 | #10 | Sopimus-PDF:t ja Markdown-ohjeet | ⬜ |
 | #12 | Näkymät: sopimukset ja ohjeet | ⬜ |
 | #13 | Asennusskriptit | ⬜ |
