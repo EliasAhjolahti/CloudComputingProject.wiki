@@ -54,15 +54,17 @@ Perustelut tarkemmin: `docs/decisions.md`
 | #6 | API:n runko ja asiakashaku | ✅ |
 | #7 | Desktop-sovelluksen runko ja asiakashaku | ✅ |
 | #8 | Endpointit: asiakas, kannettava, tiketit | ✅ |
-| #11 | Endpointit: ohjeet ja sopimus-PDF | 🔄 |
-| #5 | Tuontiskripti | ⬜ |
+| #11 | Endpointit: ohjeet ja sopimus-PDF | ✅ |
+| #5 | Tuontiskripti | 🔄 |
 | #9 | Näkymät: asiakas, kannettava, tiketit | 🔄 |
-| #10 | Sopimus-PDF:t ja Markdown-ohjeet | ⬜ |
-| #12 | Näkymät: sopimukset ja ohjeet | ⬜ |
-| #13 | Asennusskriptit | ⬜ |
-| #14 | Arkkitehtuurikuvaus ja asennusohje | ⬜ |
-| #15 | API-dokumentaatio | 🔄 |
+| #10 | Sopimus-PDF:t ja Markdown-ohjeet | ✅ |
+| #12 | Näkymät: sopimukset ja ohjeet | ✅ |
+| #13 | Asennusskriptit | 🔄 |
+| #14 | Arkkitehtuurikuvaus ja asennusohje | 🔄 |
+| #15 | API-dokumentaatio | ✅ |
 | #16 | LT-1042-skenaarion testaus | ⬜ |
+| #17 | Poista kysy-kohta sivupalkista | ⬜ |
+
 
 Ajantasainen tilanne ja tekijät: repon **Projects**-välilehti → Company Brain.
 
